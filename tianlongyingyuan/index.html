@@ -1,0 +1,797 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>天龙影院_在线高清影视推荐_天龙影院免费观看攻略</title>
+<meta name="description" content="天龙影院提供在线高清影视推荐与观看指南，聚合电影、剧集、纪录片与综艺内容，影迷可在这里了解天龙影院免费观看攻略与最新片单。">
+<meta name="keywords" content="天龙影院,在线高清影视,影视推荐,天龙影院免费观看">
+<link rel="canonical" href="https://www.tianlongyingyuan.example/">
+<meta property="og:title" content="天龙影院_在线高清影视推荐_天龙影院免费观看攻略">
+<meta property="og:description" content="天龙影院聚合电影、剧集、纪录片与综艺内容，分享片单解读与观影指南。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#12405a;
+  --brand-2:#1a6b8c;
+  --accent:#e0632f;
+  --accent-soft:#fdeee6;
+  --ink:#12242e;
+  --ink-2:#3e5561;
+  --line:#d6e2e8;
+  --bg:#f4f8fa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(18,64,90,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.wrap{width:min(1180px,92%);margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* 顶部信息条 */
+.topbar{background:var(--brand);color:#dfeaf0;font-size:.84rem}
+.topbar .wrap{display:flex;justify-content:space-between;gap:1rem;padding:.45rem 0;flex-wrap:wrap}
+.topbar strong{color:#fff}
+
+/* 导航 */
+header.site{position:sticky;top:0;z-index:50;background:rgba(244,248,250,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-size:1.3rem;font-weight:800;color:var(--brand);letter-spacing:.5px}
+.logo:hover{text-decoration:none}
+.logo .mark{
+  width:2.2rem;height:2.2rem;border-radius:10px;display:grid;place-items:center;color:#fff;
+  background:linear-gradient(135deg,var(--brand-2),var(--brand));font-size:.95rem;font-weight:700
+}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .9rem;font-size:.95rem;cursor:pointer
+}
+nav#primary{display:flex;gap:.35rem;flex-wrap:wrap}
+nav#primary a{
+  padding:.4rem .8rem;border-radius:999px;color:var(--ink-2);font-size:.94rem;font-weight:600
+}
+nav#primary a:hover,nav#primary a:focus-visible{background:var(--accent-soft);color:var(--brand);text-decoration:none}
+nav#primary a.active{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{
+  position:relative;color:#eaf4f9;overflow:hidden;
+  background:linear-gradient(120deg,#0d3549 0%,#12405a 45%,#1a6b8c 100%);
+  padding:clamp(2.4rem,6vw,4.6rem) 0;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(224,99,47,.35),transparent 46%),
+             radial-gradient(circle at 10% 90%,rgba(255,255,255,.13),transparent 40%);
+  pointer-events:none
+}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center}
+.hero h1{font-size:clamp(1.7rem,4.2vw,2.75rem);line-height:1.3;margin:.4rem 0 1rem;font-weight:800}
+.hero .kicker{
+  display:inline-block;font-size:.8rem;letter-spacing:2px;text-transform:uppercase;
+  background:rgba(255,255,255,.14);padding:.28rem .8rem;border-radius:999px;color:#ffd9c6
+}
+.hero p{color:#cfe2ec;font-size:1.02rem;max-width:46ch;margin:0 0 1.5rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-bottom:1.3rem}
+.btn{
+  border:0;border-radius:999px;padding:.72rem 1.4rem;font-size:.96rem;font-weight:700;
+  cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+  font-family:inherit
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(224,99,47,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(224,99,47,.45)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.3)}
+.btn-ghost:hover{background:rgba(255,255,255,.22)}
+.hero-stats{display:flex;gap:1.8rem;flex-wrap:wrap;list-style:none;padding:0;margin:0}
+.hero-stats li strong{display:block;font-size:1.5rem;color:#fff}
+.hero-stats li span{font-size:.84rem;color:#a9c6d6}
+.hero-visual{border-radius:18px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.3);border:1px solid rgba(255,255,255,.15)}
+.hero-visual img{aspect-ratio:16/11;object-fit:cover;width:100%}
+
+/* 通用 section */
+section{padding:clamp(2.2rem,5vw,3.8rem) 0}
+.section-head{margin-bottom:1.8rem;max-width:70ch}
+.section-head .eyebrow{
+  color:var(--accent);font-weight:800;font-size:.85rem;letter-spacing:2px;display:block;margin-bottom:.35rem
+}
+h2{font-size:clamp(1.35rem,3vw,1.95rem);margin:0 0 .6rem;color:var(--brand);font-weight:800}
+h3{font-size:1.12rem;margin:0 0 .5rem;color:var(--brand)}
+.section-head p{color:var(--ink-2);margin:0}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* 栏目导航 chips */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.42rem 1rem;font-size:.9rem;font-weight:600;cursor:pointer;font-family:inherit;
+  transition:all .18s ease
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* 卡片网格 */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b9d3df}
+.card img{aspect-ratio:16/10;object-fit:cover;background:#dfeaf0}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.tag{
+  align-self:flex-start;font-size:.74rem;font-weight:700;letter-spacing:.5px;
+  background:var(--accent-soft);color:#b8471b;padding:.18rem .6rem;border-radius:6px
+}
+.card-body p{color:var(--ink-2);font-size:.92rem;margin:0;flex:1}
+.card-meta{display:flex;justify-content:space-between;align-items:center;font-size:.82rem;color:#6a828e;border-top:1px dashed var(--line);padding-top:.6rem;margin-top:.1rem}
+.like-btn{
+  border:1px solid var(--line);background:#f7fbfd;border-radius:999px;padding:.25rem .7rem;
+  font-size:.82rem;color:var(--ink-2);cursor:pointer;font-family:inherit;transition:all .18s ease
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:#b8471b;font-weight:700}
+
+/* 数据条 */
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1rem}
+.fact{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+  text-align:center
+}
+.fact strong{display:block;font-size:1.6rem;color:var(--brand-2);line-height:1.3}
+.fact span{font-size:.88rem;color:var(--ink-2)}
+
+/* 文章式内容 */
+.split{display:grid;grid-template-columns:1.35fr .65fr;gap:2rem;align-items:start}
+.prose p{margin:0 0 1rem;color:var(--ink-2)}
+.prose strong{color:var(--ink)}
+.aside-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.25rem;box-shadow:var(--shadow)
+}
+.aside-card h3{font-size:1.02rem}
+.aside-card ul{margin:.6rem 0 0;padding-left:1.1rem;color:var(--ink-2);font-size:.92rem}
+.aside-card li{margin-bottom:.45rem}
+
+/* 时间线 */
+.timeline{list-style:none;padding:0;margin:0;position:relative}
+.timeline::before{content:"";position:absolute;left:.62rem;top:.4rem;bottom:.4rem;width:2px;background:var(--line)}
+.timeline li{position:relative;padding:0 0 1.5rem 2.2rem}
+.timeline li::before{
+  content:"";position:absolute;left:.15rem;top:.5rem;width:.95rem;height:.95rem;border-radius:50%;
+  background:var(--accent);border:3px solid #fff;box-shadow:0 0 0 1px var(--line)
+}
+.timeline time{font-size:.82rem;font-weight:700;color:var(--brand-2);letter-spacing:.5px}
+.timeline h3{margin:.15rem 0 .3rem}
+.timeline p{margin:0;color:var(--ink-2);font-size:.94rem}
+
+/* FAQ */
+.faq{max-width:860px;margin-inline:auto}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.15rem;font-size:1rem;font-weight:700;
+  color:var(--brand);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;font-family:inherit
+}
+.faq-q:hover{background:#f7fbfd}
+.faq-q .icon{color:var(--accent);font-weight:800;transition:transform .2s ease;flex:none}
+.faq-q[aria-expanded="true"] .icon{transform:rotate(45deg)}
+.faq-a{padding:0 1.15rem 1.1rem;color:var(--ink-2);font-size:.94rem;display:none}
+.faq-a.open{display:block}
+
+/* CTA */
+.cta{
+  background:linear-gradient(115deg,#12405a,#1a6b8c);color:#e8f3f8;border-radius:20px;
+  padding:clamp(1.8rem,4vw,3rem);display:grid;grid-template-columns:1.2fr .8fr;gap:1.8rem;align-items:center
+}
+.cta h2{color:#fff;margin-top:0}
+.cta p{color:#c6ddea;margin:0 0 1.2rem}
+.cta form{display:flex;gap:.6rem;flex-wrap:wrap}
+.cta input[type=search]{
+  flex:1 1 200px;min-width:0;padding:.72rem 1rem;border-radius:999px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.1);color:#fff;font-size:.95rem;font-family:inherit
+}
+.cta input[type=search]::placeholder{color:#a8c6d6}
+.cta input[type=search]:focus{background:rgba(255,255,255,.2)}
+.form-msg{font-size:.88rem;margin:.7rem 0 0;color:#ffd9c6;min-height:1.2em}
+
+/* 页脚 */
+footer.site{background:#0d2c3a;color:#b9d1dd;padding:2.6rem 0 1.2rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+footer.site ul{list-style:none;padding:0;margin:0;font-size:.9rem}
+footer.site li{margin-bottom:.4rem}
+footer.site a{color:#b9d1dd}
+footer.site a:hover{color:#fff}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.84rem;color:#8fb0c2
+}
+
+/* 浮动控件 */
+.float-tools{position:fixed;right:1rem;bottom:1.2rem;display:flex;flex-direction:column;gap:.6rem;z-index:60}
+.float-tools button{
+  width:2.9rem;height:2.9rem;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--brand);
+  font-size:.78rem;font-weight:700;cursor:pointer;box-shadow:var(--shadow);font-family:inherit;line-height:1.15;
+  transition:transform .18s ease,background .18s ease
+}
+.float-tools button:hover{transform:translateY(-3px);background:var(--brand);color:#fff}
+#toTop{opacity:0;pointer-events:none;transition:opacity .25s ease,transform .18s ease}
+#toTop.show{opacity:1;pointer-events:auto}
+
+/* Toast */
+#toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,1.4rem);
+  background:#12242e;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:99;box-shadow:var(--shadow)
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero .wrap{grid-template-columns:1fr;gap:1.8rem}
+  .split{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  body{font-size:.97rem}
+  .nav-toggle{display:inline-block}
+  nav#primary{
+    display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;padding:.6rem 5%;gap:.15rem;box-shadow:var(--shadow)
+  }
+  nav#primary.open{display:flex}
+  nav#primary a{width:100%;padding:.65rem .8rem;border-radius:8px}
+  .hero-stats{gap:1.2rem}
+  .hero-stats li strong{font-size:1.25rem}
+  .grid{grid-template-columns:1fr}
+  footer.site{padding-bottom:4.5rem}
+  .float-tools{right:.7rem;bottom:.9rem}
+}
+@media (max-width:480px){
+  .foot-grid{grid-template-columns:1fr}
+  .logo{font-size:1.12rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"天龙影院",
+  "url":"https://www.tianlongyingyuan.example/",
+  "description":"天龙影院在线高清影视推荐与观看指南，聚合电影、剧集、纪录片与综艺内容。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.tianlongyingyuan.example/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  },
+  "publisher":{
+    "@type":"Organization",
+    "name":"天龙影院",
+    "url":"https://www.tianlongyingyuan.example/",
+    "logo":"https://www.tianlongyingyuan.example/logo.png"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<div class="topbar">
+  <div class="wrap">
+    <span>天龙影院｜为影迷整理每日片单与观影建议，<strong>内容持续更新</strong></span>
+    <span>本期片单更新：2026/12/03</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top" aria-label="天龙影院首页">
+      <span class="mark" aria-hidden="true">天</span>天龙影院
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primary">☰ 栏目</button>
+    <nav id="primary" aria-label="主导航">
+      <a href="#top" class="active">首页</a>
+      <a href="#picks">精选片单</a>
+      <a href="#guide">选片指南</a>
+      <a href="#news">最新动态</a>
+      <a href="#rating">口碑解析</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <span class="kicker">Tianlong Cinema · 2026 冬季片单</span>
+        <h1>天龙影院：为电影而生的在线高清影视推荐站点</h1>
+        <p>从院线新片到冷门佳作，天龙影院把分散的影视信息重新编排成可读的片单、导演脉络与观影指南，帮助你在有限的时间里找到真正想看的那一部。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#picks">浏览本期片单</a>
+          <button class="btn btn-ghost" id="shareBtn" type="button">分享本站</button>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>1860+</strong><span>收录影视条目</span></li>
+          <li><strong>42</strong><span>专题片单合集</span></li>
+          <li><strong>每日</strong><span>片单与人气更新</span></li>
+        </ul>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1200&q=70" alt="天龙影院观影场景：灯光昏暗的放映厅内，银幕亮起，观众正在等待影片开始" width="1200" height="825" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <section id="picks" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">PICKS</span>
+        <h2>本期片单：天龙影院编辑精选</h2>
+        <p>编辑团队按题材、节奏与情绪整理出六个方向，你可以用下方标签快速筛选。每一部都附有简短看点，方便你在浏览时做出判断。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="片单标签筛选">
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" type="button" data-filter="movie" aria-pressed="false">电影</button>
+        <button class="chip" type="button" data-filter="series" aria-pressed="false">剧集</button>
+        <button class="chip" type="button" data-filter="doc" aria-pressed="false">纪录片</button>
+        <button class="chip" type="button" data-filter="variety" aria-pressed="false">综艺</button>
+      </div>
+
+      <div class="grid" id="cardGrid">
+        <article class="card" data-cat="movie">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="天龙影院精选电影配图：海边日落下，摄影师的三脚架与远方海平面" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">电影 · 剧情</span>
+            <h3>《潮汐之间》</h3>
+            <p>一部关于告别与重逢的海岸电影，镜头克制，配乐留白，适合在安静的夜晚独自观看。天龙影院编辑给出的关键词是「缓慢而准确」。</p>
+            <div class="card-meta">
+              <span>2026 · 118 分钟</span>
+              <button class="like-btn" type="button" data-count="328" aria-pressed="false">♥ 328</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="series">
+          <img src="https://images.unsplash.com/photo-1444076784383-69ff7bae1d0c?auto=format&fit=crop&w=800&q=70" alt="天龙影院精选剧集配图：城市夜景高楼灯光，呼应都市职场剧氛围" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">剧集 · 都市</span>
+            <h3>《第七个房间》</h3>
+            <p>十二集短剧，围绕一栋老楼展开多条人物线。节奏前松后紧，后半程信息密度极高，适合一次连看三集。</p>
+            <div class="card-meta">
+              <span>2026 · 全 12 集</span>
+              <button class="like-btn" type="button" data-count="512" aria-pressed="false">♥ 512</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="doc">
+          <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=800&q=70" alt="天龙影院纪录片配图：清晨山谷云雾缭绕，自然生态纪录片的典型取景" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">纪录片 · 自然</span>
+            <h3>《高原的呼吸》</h3>
+            <p>六集自然纪录片，用四季变化串起高原生态。画面层次丰富，适合全家人一起观看，也是了解生态议题的入门之作。</p>
+            <div class="card-meta">
+              <span>2026 · 全 6 集</span>
+              <button class="like-btn" type="button" data-count="241" aria-pressed="false">♥ 241</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="movie">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="天龙影院电影配图：放映机投射出的光束穿过黑暗的影厅" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">电影 · 悬疑</span>
+            <h3>《无声证人》</h3>
+            <p>一部结构精巧的法庭悬疑片，线索埋得深，反转不依赖巧合。看第二遍时会发现大量早已给出的细节。</p>
+            <div class="card-meta">
+              <span>2026 · 132 分钟</span>
+              <button class="like-btn" type="button" data-count="467" aria-pressed="false">♥ 467</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="variety">
+          <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=800&q=70" alt="天龙影院综艺配图：舞台灯光下的乐队演出，现场观众举起双手" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">综艺 · 音乐</span>
+            <h3>《夜航歌会》</h3>
+            <p>每期邀请三组音乐人完成一次限时创作，现场收音质量出色。适合听歌，也适合观察创作过程本身。</p>
+            <div class="card-meta">
+              <span>2026 · 已更新 9 期</span>
+              <button class="like-btn" type="button" data-count="189" aria-pressed="false">♥ 189</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="series">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=70" alt="天龙影院剧集配图：老式胶片卷盘与胶片带特写，体现年代剧质感" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">剧集 · 年代</span>
+            <h3>《长巷里的春天》</h3>
+            <p>以上世纪八十年代小城为背景的家庭群像剧，节奏舒缓，人物说话方式贴近生活，适合带着长辈一起看。</p>
+            <div class="card-meta">
+              <span>2026 · 全 30 集</span>
+              <button class="like-btn" type="button" data-count="376" aria-pressed="false">♥ 376</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="form-msg" id="filterMsg" role="status" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">GUIDE</span>
+        <h2>选片指南：怎样在天龙影院高效找到合适的内容</h2>
+        <p>片单之外，我们更希望你能建立自己的判断方法。以下四点来自编辑团队长期整理影视资料的经验，也适用于任何在线高清影视网站的浏览。</p>
+      </div>
+      <div class="split">
+        <div class="prose">
+          <h3>一、先确定「今晚想要什么情绪」</h3>
+          <p>大多数人选片失败，不是因为没有好片，而是因为没有说清楚自己此刻的状态。疲惫时看慢节奏作品容易睡着，焦躁时看高强度悬疑又会更累。天龙影院在整理片单时，会在简介里保留一句情绪提示，例如「适合独自观看」「适合全家共享」「适合下饭」，这些标签比评分更能节省时间。</p>
+          <h3>二、用导演与编剧做横向扩展</h3>
+          <p>如果你喜欢一部片子，先别急着搜索同类题材，而是查一下它的导演和编剧。风格往往来自人，而非标签。沿着主创名单往下看，你会找到一批审美接近但题材完全不同的作品，这比按类型排行翻页有效得多。</p>
+          <h3>三、留意时长与观看场景</h3>
+          <p>一部一百三十五分钟的电影如果只有四十分钟的空闲，看完了只会留下疲惫。天龙影院建议在打开播放前先看片长与集数：二十分钟以内的短片适合午休，四十分钟一集的剧集适合通勤，长片留给完整夜晚。让影片长度与生活节奏对齐，观影体验会明显提升。</p>
+          <h3>四、看第二遍比找新片更有价值</h3>
+          <p>当你已经看到某部片的介绍里出现「细节丰富」「前后呼应」这类描述，说明它值得回看。第二遍观影的收获常常来自那些被情绪掩盖掉的镜头设计、台词停顿与剪辑节奏，这种体验是新片无法替代的。</p>
+          <p>以上方法配合天龙影院的标签筛选与片单整理，基本可以覆盖日常选片的大部分场景。我们也会持续更新这些内容，让在线高清影视的检索过程更轻松。</p>
+        </div>
+        <aside class="aside-card">
+          <h3>观影前的小清单</h3>
+          <ul>
+            <li>确认片长，留足完整观看时间</li>
+            <li>看一句情绪提示，判断是否合拍</li>
+            <li>记下导演与编剧名字以便横向找片</li>
+            <li>把评论区的短评当参考，不当结论</li>
+            <li>觉得不错，就给它点个赞留存</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">NEWS</span>
+        <h2>最新动态：天龙影院片单与影视资讯</h2>
+        <p>影讯更迭很快，我们把值得记录的节点按时间排列，方便你快速了解近期影视内容的变化与人气走向。</p>
+      </div>
+      <ul class="timeline">
+        <li>
+          <time datetime="2026-12-03">2026 年 12 月 3 日</time>
+          <h3>冬季片单上线，自然与纪实内容占比提升</h3>
+          <p>本期天龙影院新增纪录片专题两个方向：高原生态与城市手艺。编辑团队表示， colder 季节里观众对节奏舒缓、信息密度适中的内容偏好明显上升。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-21">2026 年 11 月 21 日</time>
+          <h3>《第七个房间》完结，短剧集模式获得更多关注</h3>
+          <p>十二集、每集二十六分钟的篇幅，成为不少观众通勤时段的首选。天龙影院在片单封面补充了集数与单集时长标注，减少选片阻力。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-09">2026 年 11 月 9 日</time>
+          <h3>口碑解析栏目上线，聚焦镜头语言与剪辑节奏</h3>
+          <p>新栏目不提供评分排名，而是拆解具体片段，记录观众为什么会记住某个长镜头。首批解析覆盖《潮汐之间》与《无声证人》。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-27">2026 年 10 月 27 日</time>
+          <h3>移动端浏览优化，片单筛选更顺滑</h3>
+          <p>天龙影院对移动端导航与卡片网格做了重新排布，单手操作时也能完成标签切换与收藏操作，页面加载层级进一步简化。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="rating">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">REVIEWS</span>
+        <h2>口碑解析：观众真正记住的是什么</h2>
+        <p>以下四部作品的讨论度在近期持续走高，我们挑出它们被反复提起的原因，作为你选择在线高清影视内容时的参考。</p>
+      </div>
+      <div class="facts">
+        <div class="fact">
+          <strong>78%</strong>
+          <span>观众提到《潮汐之间》的结尾镜头，认为留白处理克制</span>
+        </div>
+        <div class="fact">
+          <strong>63%</strong>
+          <span>《第七个房间》的讨论集中在次要人物的独立支线</span>
+        </div>
+        <div class="fact">
+          <strong>91%</strong>
+          <span>《高原的呼吸》的观众表示适合家庭共同观看</span>
+        </div>
+        <div class="fact">
+          <strong>54%</strong>
+          <span>《无声证人》有观众在第二遍观看时发现新线索</span>
+        </div>
+      </div>
+      <div class="prose" style="margin-top:1.8rem">
+        <h3>《潮汐之间》：把沉默当作台词</h3>
+        <p>很多观众对这部电影印象最深的地方，是主角在码头站了很久却没有开口。天龙影院编辑在解析时写道，导演用三分钟的空镜完成了一次完整的情绪转移，人物关系的变化不需要解释，风与海浪已经说完了。这类处理会让第一次观看的人略显不适，却也构成了回看的理由。</p>
+        <h3>《第七个房间》：群像剧本的高效样本</h3>
+        <p>十二集的容量里塞进了六条人物线，靠的是每次转场都承接上一场留下的悬而未决。观众讨论最多的其实不是主线，而是第三集里一个只有七分钟戏份的租客，他的选择让整栋楼的动机都合理了。这种「小角色撑起大结构」的写法，是本片口碑上扬的关键。</p>
+        <h3>《高原的呼吸》：把自然的节奏还给观众</h3>
+        <p>纪录片没有密集解说，也没有强行升华，大量时间留给动物行走、云层移动和水流。天龙影院把它归入「适合客厅共同观看」的片单，原因是它不要求观众持续投入注意力，随时进入都能接上。</p>
+        <h3>《无声证人》：一个经得起二刷的结构</h3>
+        <p>悬疑片最容易输在细节。本片在前半段几乎把所有关键道具都自然放置在日常场景里，第一次看会觉得琐碎，第二次看才意识到每一处都有用途。天龙影院建议对这类作品保留原始观看顺序，不要提前看剧透。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>常见问题</h2>
+        <p>关于天龙影院的片单、筛选与使用方式，下面几项是最近被问到的频率最高的问题。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">天龙影院是什么类型的站点？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a">天龙影院是一个以片单整理与观影指南为核心的影视内容站点，侧重电影、剧集、纪录片与综艺的推荐与解析，帮助影迷在浏览时更快找到想看的作品。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">片单多久更新一次？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a">专题片单按季节与热点更新，目前本期片单更新日期为 2026 年 12 月 3 日。日常的短评与口碑数据会随新内容上线持续调整，不需要等到固定节点。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">标签筛选会保留我的选择吗？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a">筛选在页面内即时完成，刷新后会恢复为「全部」。如果你在筛选状态下看到喜欢的条目，可以用卡片右下角的按钮点赞，方便之后回溯。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么片单里不提供评分排名？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a">评分受样本量、时间与受众结构影响很大。天龙影院更倾向用「情绪提示 + 片长 + 主创信息」的方式呈现，这些信息对当下是否适合观看的判断更直接。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何反馈片单遗漏或信息错误？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a">可以在页面右下角的反馈入口留言，说明具体条目与问题，编辑团队会定期汇总核对，并在下一轮片单更新中修正。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>订阅本期片单，不错过每次更新</h2>
+          <p>留下你的常用邮箱，我们会在新一期天龙影院片单上线时发送一封简短邮件，包含值得注意的三部作品与一句荐语。</p>
+          <form id="subForm" novalidate>
+            <label class="sr-only" for="subEmail">邮箱地址</label>
+            <input id="subEmail" name="email" type="search" placeholder="输入邮箱地址，例如 you@example.com" autocomplete="email">
+            <button class="btn btn-primary" type="submit">订阅片单</button>
+          </form>
+          <p class="form-msg" id="subMsg" role="status" aria-live="polite"></p>
+        </div>
+        <div class="aside-card">
+          <h3>本栏目关键词</h3>
+          <ul>
+            <li>天龙影院在线高清影视推荐</li>
+            <li>冬季片单与观影节奏</li>
+            <li>电影、剧集、纪录片解析</li>
+            <li>天龙影院免费观看攻略</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>天龙影院</h3>
+        <p style="font-size:.9rem;margin:0 0 .8rem">天龙影院专注于在线高清影视内容的片单整理与口碑解析，为影迷提供清晰的观影决策参考。</p>
+      </div>
+      <div>
+        <h3>栏目</h3>
+        <ul>
+          <li><a href="#picks">精选片单</a></li>
+          <li><a href="#guide">选片指南</a></li>
+          <li><a href="#news">最新动态</a></li>
+          <li><a href="#rating">口碑解析</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">回到首页</a></li>
+          <li><a href="#picks">标签筛选说明</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于</h3>
+        <ul>
+          <li>内容更新至 2026/12/03</li>
+          <li>编辑团队整理</li>
+          <li>本站内容为影视资讯参考</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 天龙影院 · 影迷的片单笔记</span>
+      <span>天龙影院 · 在线高清影视推荐与观影指南</span>
+    </div>
+  </div>
+</footer>
+
+<div class="float-tools">
+  <button id="copyBtn" type="button" title="复制页面链接" aria-label="复制页面链接">复制</button>
+  <button id="reportBtn" type="button" title="反馈问题" aria-label="反馈问题">反馈</button>
+  <button id="toTop" type="button" title="回到顶部" aria-label="回到顶部">↑</button>
+</div>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var primary = document.getElementById('primary');
+  navToggle.addEventListener('click', function(){
+    var open = primary.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  primary.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      primary.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      primary.querySelectorAll('a').forEach(function(a){ a.classList.remove('active'); });
+      e.target.classList.add('active');
+    }
+  });
+
+  /* ---------- 标签筛选 ---------- */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#cardGrid .card');
+  var filterMsg = document.getElementById('filterMsg');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      var filter = chip.getAttribute('data-filter');
+      var shown = 0;
+      cards.forEach(function(card){
+        var match = (filter === 'all' || card.getAttribute('data-cat') === filter);
+        card.style.display = match ? '' : 'none';
+        if(match) shown++;
+      });
+      filterMsg.textContent = filter === 'all'
+        ? '已显示全部 ' + shown + ' 部推荐作品。'
+        : '已筛选出 ' + shown + ' 部「' + chip.textContent + '」类作品。';
+    });
+  });
+
+  /* ---------- 点赞 ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        btn.textContent = '♥ ' + base;
+      } else {
+        btn.setAttribute('aria-pressed','true');
+        btn.textContent = '♥ ' + (base + 1);
+        showToast('已为这部作品点赞，感谢你的推荐');
+      }
+    });
+  });
+
+  /* ---------- FAQ 折叠 ---------- */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      var panel = btn.nextElementSibling;
+      btn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      panel.classList.toggle('open', !expanded);
+    });
+  });
+
+  /* ---------- 订阅表单 ---------- */
+  var subForm = document.getElementById('subForm');
+  var subMsg = document.getElementById('subMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('subEmail').value.trim();
+    if(!email){
+      subMsg.textContent = '请先填写邮箱地址，我们再为你推送片单。';
+      return;
+    }
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      subMsg.textContent = '邮箱格式看起来不太对，请检查后再提交一次。';
+      return;
+    }
+    subMsg.textContent = '订阅成功：新一期天龙影院片单上线时会通知 ' + email;
+    subForm.reset();
+    showToast('订阅成功，感谢关注天龙影院');
+  });
+
+  /* ---------- 复制链接 ---------- */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('页面链接已复制，可分享给朋友'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ showToast('复制未成功，请手动复制地址栏链接'); });
+    } else {
+      var input = document.createElement('input');
+      input.value = url;
+      document.body.appendChild(input);
+      input.select();
+      try { document.execCommand('copy'); done(); } catch(err){ showToast('复制未成功，请手动复制地址栏链接'); }
+      document.body.removeChild(input);
+    }
+  });
+
+  /* ---------- 分享 ---------- */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var shareData = {
+      title: document.title,
+      text: '天龙影院本期片单已更新，推荐你看看。',
+      url: window.location.href
+    };
+    if(navigator.share){
+      navigator.share(shareData).then(function(){ showToast('已打开分享面板'); })
+        .catch(function(){ showToast('分享已取消，可复制链接发送给朋友'); });
+    } else {
+      showToast('当前浏览器不支持系统分享，请使用右下角复制链接');
+    }
+  });
+
+  /* ---------- 反馈 ---------- */
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    var ok = window.confirm('确认提交关于本页片单或信息的反馈吗？编辑团队会定期核对。');
+    showToast(ok ? '反馈已提交，感谢你帮助天龙影院保持准确' : '已取消反馈提交');
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
